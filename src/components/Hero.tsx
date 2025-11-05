@@ -1,5 +1,5 @@
 import { ChevronDown } from 'lucide-react';
-import bgImage from '../assets/gallery/mpi-7.webp';
+import bgImage from '../assets/logo/logo.jpg';
 
 const Hero = () => {
   const scrollToSection = (href: string) => {

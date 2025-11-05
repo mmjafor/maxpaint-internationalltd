@@ -82,10 +82,10 @@ const Footer = () => {
           <div>
             <h4 className="text-xl font-bold mb-4">Contact Info</h4>
             <ul className="space-y-2 text-gray-400">
-              <li>Habibulla Mottalib Plaza, Bhulta</li>
-              <li>Rupgonj, Narayanganj</li>
-              <li>Phone: +880 1234-567890</li>
-              <li>Email: info@maxpaintint.com</li>
+              <li>56,Dogair Paschimpara Bazar Road, Sarulia</li>
+              <li>Demra, Dhaka-1361</li>
+              <li>Phone: +880 1826-178166</li>
+              <li>Email: maxpaintinternational@gmail.com</li>
             </ul>
           </div>
         </div>

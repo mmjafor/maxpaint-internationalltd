@@ -55,8 +55,8 @@ const Contact = () => {
                   <div>
                     <h4 className="font-semibold text-gray-800 mb-1">Address</h4>
                     <p className="text-gray-600">
-                      Habibulla Mottalib Plaza, (Fast Floor) Bhulta<br />
-                      Rupgonj, Narayanganj
+                      56,Dogair Paschimpara Bazar Road, Sarulia<br />
+                      Demra, Dhaka-1361
                     </p>
                   </div>
                 </div>
@@ -64,16 +64,14 @@ const Contact = () => {
                   <Phone className="text-red-600 flex-shrink-0 mt-1" size={24} />
                   <div>
                     <h4 className="font-semibold text-gray-800 mb-1">Phone</h4>
-                    <p className="text-gray-600">+880 1234-567890</p>
-                    <p className="text-gray-600">+880 1234-567891</p>
+                    <p className="text-gray-600">+880 1826-178166</p>
                   </div>
                 </div>
                 <div className="flex items-start space-x-4">
                   <Mail className="text-red-600 flex-shrink-0 mt-1" size={24} />
                   <div>
                     <h4 className="font-semibold text-gray-800 mb-1">Email</h4>
-                    <p className="text-gray-600">info@maxpaintint.com</p>
-                    <p className="text-gray-600">sales@maxpaintint.com</p>
+                    <p className="text-gray-600">maxpaintinternational@gmail.com</p>
                   </div>
                 </div>
               </div>
